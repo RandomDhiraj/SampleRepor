@@ -1,0 +1,12 @@
+{
+  "name": "awesome-tool",
+  "version": "1.0.0",
+  "description": "A simple demonstration tool",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["demo", "tool"],
+  "author": "",
+  "license": "MIT"
+}
